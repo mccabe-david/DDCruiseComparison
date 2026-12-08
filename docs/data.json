@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:46:33.498696+00:00",
+  "generatedAt": "2026-12-08T19:52:34.739896+00:00",
   "voyageOrder": [
     "DD1566",
     "DD1567",
@@ -546,6 +546,20 @@
     },
     {
       "stateroomId": "10020",
+      "deck": 10,
+      "type": "DD-VERANDAH",
+      "subtype": "DD-VERANDAH-DELUXEOCEANVIEW",
+      "category": "05A",
+      "location": "FORWARD",
+      "prices": {
+        "DD1566": 3192.08,
+        "DD1567": 9661.74,
+        "DD1568": 3761.66
+      },
+      "total": 16615.48
+    },
+    {
+      "stateroomId": "10028",
       "deck": 10,
       "type": "DD-VERANDAH",
       "subtype": "DD-VERANDAH-DELUXEOCEANVIEW",
