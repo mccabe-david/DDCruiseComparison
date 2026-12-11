@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:45:03.475709+00:00",
+  "generatedAt": "2026-12-11T00:49:51.873352+00:00",
   "voyageOrder": [
     "DD1566",
     "DD1567",
@@ -655,20 +655,6 @@
         "DD1568": 3761.66
       },
       "total": 16615.48
-    },
-    {
-      "stateroomId": "10160",
-      "deck": 10,
-      "type": "DD-VERANDAH",
-      "subtype": "DD-VERANDAH-DELUXEFAMILY",
-      "category": "04E",
-      "location": "AFT",
-      "prices": {
-        "DD1566": 3216.08,
-        "DD1567": 9717.74,
-        "DD1568": 3785.66
-      },
-      "total": 16719.48
     },
     {
       "stateroomId": "10520",
