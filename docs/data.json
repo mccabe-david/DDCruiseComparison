@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:55:40.938194+00:00",
+  "generatedAt": "2026-12-12T07:56:59.139909+00:00",
   "voyageOrder": [
     "DD1566",
     "DD1567",
@@ -265,20 +265,6 @@
       "total": 18139.48
     },
     {
-      "stateroomId": "6622",
-      "deck": 6,
-      "type": "DD-VERANDAH",
-      "subtype": "DD-VERANDAH-DELUXEFAMILY",
-      "category": "04C",
-      "location": "AFT",
-      "prices": {
-        "DD1566": 3496.08,
-        "DD1567": 10529.74,
-        "DD1568": 4113.66
-      },
-      "total": 18139.48
-    },
-    {
       "stateroomId": "6634",
       "deck": 6,
       "type": "DD-VERANDAH",
@@ -489,6 +475,34 @@
       "total": 18413.48
     },
     {
+      "stateroomId": "8658",
+      "deck": 8,
+      "type": "DD-VERANDAH",
+      "subtype": "DD-VERANDAH-DELUXEOCEANVIEW",
+      "category": "05B",
+      "location": "AFT",
+      "prices": {
+        "DD1566": 3128.08,
+        "DD1567": 9507.74,
+        "DD1568": 3665.66
+      },
+      "total": 16301.48
+    },
+    {
+      "stateroomId": "8660",
+      "deck": 8,
+      "type": "DD-VERANDAH",
+      "subtype": "DD-VERANDAH-DELUXEOCEANVIEW",
+      "category": "05B",
+      "location": "AFT",
+      "prices": {
+        "DD1566": 3128.08,
+        "DD1567": 9507.74,
+        "DD1568": 3665.66
+      },
+      "total": 16301.48
+    },
+    {
       "stateroomId": "9026",
       "deck": 9,
       "type": "DD-VERANDAH",
@@ -543,6 +557,20 @@
         "DD1568": 3761.66
       },
       "total": 16615.48
+    },
+    {
+      "stateroomId": "9590",
+      "deck": 9,
+      "type": "DD-VERANDAH",
+      "subtype": "DD-VERANDAH-DELUXEFAMILY",
+      "category": "04A",
+      "location": "MID",
+      "prices": {
+        "DD1566": 3624.08,
+        "DD1567": 10963.74,
+        "DD1568": 4289.66
+      },
+      "total": 18877.48
     },
     {
       "stateroomId": "10020",
