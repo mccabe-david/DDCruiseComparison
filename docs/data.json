@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:45:11.422037+00:00",
+  "generatedAt": "2026-12-15T13:33:01.295058+00:00",
   "voyageOrder": [
     "DD1566",
     "DD1567",
@@ -123,20 +123,6 @@
         "DD1568": 3785.66
       },
       "total": 16719.48
-    },
-    {
-      "stateroomId": "6679",
-      "deck": 6,
-      "type": "DD-INSIDE",
-      "subtype": "DD-INSIDE-STANDARD",
-      "category": "11B",
-      "location": "AFT",
-      "prices": {
-        "DD1566": 2608.08,
-        "DD1567": 7855.74,
-        "DD1568": 3097.66
-      },
-      "total": 13561.48
     },
     {
       "stateroomId": "6016",
