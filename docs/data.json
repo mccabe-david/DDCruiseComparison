@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:50:16.081860+00:00",
+  "generatedAt": "2026-12-28T00:24:01.866634+00:00",
   "voyageOrder": [
     "DD1566",
     "DD1567",
@@ -251,20 +251,6 @@
       "total": 18147.48
     },
     {
-      "stateroomId": "6616",
-      "deck": 6,
-      "type": "DD-VERANDAH",
-      "subtype": "DD-VERANDAH-DELUXEFAMILY",
-      "category": "04C",
-      "location": "AFT",
-      "prices": {
-        "DD1566": 3500.08,
-        "DD1567": 10529.74,
-        "DD1568": 4117.66
-      },
-      "total": 18147.48
-    },
-    {
       "stateroomId": "6620",
       "deck": 6,
       "type": "DD-VERANDAH",
@@ -280,6 +266,20 @@
     },
     {
       "stateroomId": "6634",
+      "deck": 6,
+      "type": "DD-VERANDAH",
+      "subtype": "DD-VERANDAH-DELUXEFAMILY",
+      "category": "04C",
+      "location": "AFT",
+      "prices": {
+        "DD1566": 3500.08,
+        "DD1567": 10529.74,
+        "DD1568": 4117.66
+      },
+      "total": 18147.48
+    },
+    {
+      "stateroomId": "6636",
       "deck": 6,
       "type": "DD-VERANDAH",
       "subtype": "DD-VERANDAH-DELUXEFAMILY",
